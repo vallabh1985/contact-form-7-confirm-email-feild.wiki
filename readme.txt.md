@@ -2,11 +2,8 @@ Welcome to the contact-form-7-confirm-email-feild wiki!
 
 === Contact Form 7 Confirm Email Feild ===
 Contributors: Vallabh Vyas
-
 Tags: contact form 7, form, confirm email, cf7 confirm email feild, double check email 
-
 Requires at least: 3.5
-
 Tested up to: 4.1
 
 
